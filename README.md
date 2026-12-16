@@ -67,7 +67,7 @@ All screenshots are taken in RIVET's demo mode, which shows a made-up PC, in the
 
 ## Free vs Pro
 
-Every install starts with a 14-day trial of everything, once per PC. After that, Free keeps working with no time limit. Pro is a one-time in-app purchase through the Microsoft Store, priced in your local currency and tied to your Microsoft account. There is no subscription.
+Every install starts with a 14-day trial of everything, once per PC. After that, Free keeps working with no time limit. Pro is a one-time in-app purchase of $4.99 through the Microsoft Store (the Store shows the price in your local currency) and tied to your Microsoft account. There is no subscription.
 
 | | Free | Pro |
 | --- | :---: | :---: |
@@ -106,7 +106,7 @@ The full, exact list of network activity is in [PRIVACY.md](PRIVACY.md).
 ## FAQ
 
 **Is RIVET free?**
-Yes. Installing is free and everything is unlocked for 14 days. After that, Free keeps working with no time limit. Pro is an optional one-time purchase.
+Yes. Installing is free and everything is unlocked for 14 days. After that, Free keeps working with no time limit. Pro is an optional one-time purchase of $4.99.
 
 **Does RIVET send my data anywhere?**
 No. There is no telemetry, no analytics, no crash reporting and no account. See [PRIVACY.md](PRIVACY.md) for every network connection and when it happens.

@@ -1,0 +1,8 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Security problem
+    url: mailto:support@get-rivet.com
+    about: Please report security problems privately by email, not in an issue.
+  - name: Get RIVET
+    url: https://apps.microsoft.com/detail/9nvh0c7jzk0m
+    about: RIVET is available from the Microsoft Store only.

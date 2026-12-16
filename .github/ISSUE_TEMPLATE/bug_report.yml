@@ -1,0 +1,74 @@
+name: Bug report
+description: Something in RIVET doesn't work as it should
+labels: ["bug"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for reporting. Please don't include personal details such as your name, email, IP address or file paths with your user name in them.
+        Security problems go to support@get-rivet.com instead (see SECURITY.md).
+  - type: input
+    id: version
+    attributes:
+      label: RIVET version
+      description: Shown in Settings.
+      placeholder: "3.7.8"
+    validations:
+      required: true
+  - type: input
+    id: windows
+    attributes:
+      label: Windows version and build
+      description: Press Win+R, type winver and press Enter.
+      placeholder: "Windows 11 24H2, build 26100"
+    validations:
+      required: true
+  - type: dropdown
+    id: plan
+    attributes:
+      label: Plan
+      options:
+        - Free
+        - Pro trial
+        - Pro
+    validations:
+      required: true
+  - type: dropdown
+    id: area
+    attributes:
+      label: Which part of RIVET?
+      options:
+        - Overview
+        - Ask RIVET or Spark
+        - Checkup
+        - Startup
+        - Cleanup
+        - Processes and services
+        - Tweaks or Windows AI switches
+        - History, undo or rollback
+        - Guard or update report
+        - Settings, language or theme
+        - Store purchase or licence
+        - Other
+    validations:
+      required: true
+  - type: textarea
+    id: what
+    attributes:
+      label: What happened?
+      description: What did you do, what did you expect, and what happened instead?
+    validations:
+      required: true
+  - type: textarea
+    id: steps
+    attributes:
+      label: Steps to reproduce
+      placeholder: |
+        1. Open ...
+        2. Press ...
+        3. See ...
+  - type: textarea
+    id: extra
+    attributes:
+      label: Screenshots or anything else
+      description: Please check screenshots for personal details before attaching them.

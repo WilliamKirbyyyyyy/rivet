@@ -1,0 +1,26 @@
+name: Feature request
+description: Suggest something RIVET could do
+labels: ["enhancement"]
+body:
+  - type: textarea
+    id: problem
+    attributes:
+      label: What are you trying to do?
+      description: Describe the problem or task, not only the feature you have in mind.
+    validations:
+      required: true
+  - type: textarea
+    id: idea
+    attributes:
+      label: What would help?
+      description: How you'd like RIVET to handle it.
+  - type: textarea
+    id: today
+    attributes:
+      label: How do you do it today?
+      description: For example with Task Manager, Settings or another tool.
+  - type: input
+    id: version
+    attributes:
+      label: RIVET version (optional)
+      placeholder: "3.7.8"

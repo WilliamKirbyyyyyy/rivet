@@ -2,13 +2,13 @@
 
 # RIVET
 
-**Free Windows system manager with an on-device AI assistant (Pro): startup manager, PC cleanup, Recall and Copilot switches, no telemetry.**
+**Free Windows system manager with an on-device AI assistant: startup manager, PC cleanup, Recall and Copilot switches, no telemetry.**
 
 RIVET is a Windows 10 and 11 app by Kirby Systems. It shows what your PC is doing, explains it in plain English, and lets you change it safely: every change is previewed before it runs and written to a history, and most changes can be undone, even after a restart.
 
 - Get it: [Microsoft Store](https://apps.microsoft.com/detail/9nvh0c7jzk0m) (the only official download)
 - Website: [get-rivet.com](https://get-rivet.com/)
-- Current version: 3.7.8, released 9 December 2026
+- Current version: 3.8.0, released 18 December 2026
 
 This repository holds RIVET's public documentation, changelog, privacy notes and issue tracker. RIVET itself is closed source, so there is no source code here and no download other than the Store link.
 
@@ -19,7 +19,7 @@ All screenshots are taken in RIVET's demo mode, which shows a made-up PC, in the
 | Overview | Checkup |
 | --- | --- |
 | ![RIVET overview: processor, memory, graphics, disk, network and uptime](docs/screenshots/01-overview.png) | ![RIVET checkup results: space to recover, startup apps flagged, last boot time](docs/screenshots/02-checkup.png) |
-| **Startup manager** | **Ask RIVET (Pro)** |
+| **Startup manager** | **Ask RIVET** |
 | ![RIVET startup manager listing startup apps with their measured impact](docs/screenshots/03-startup.png) | ![Ask RIVET answering "Why is my PC slow?" with the readings behind the answer](docs/screenshots/04-ask-rivet.png) |
 | **Tweaks: Windows AI features** | |
 | ![RIVET Tweaks with the Windows AI feature switches for Recall, Click to Do and Paint](docs/screenshots/05-tweaks-windows-ai.png) | |
@@ -56,8 +56,8 @@ All screenshots are taken in RIVET's demo mode, which shows a made-up PC, in the
 - Windows settings, startup apps and service start types can be undone even after a restart. Before putting a value back, RIVET checks it is still what RIVET left.
 - Cleanup and ending a process cannot be undone, and RIVET says so before you confirm.
 
-**Ask RIVET and Spark (Pro)**
-- Ask about your PC in plain language. Answers are built from readings RIVET takes itself, and any fix is shown as a preview first.
+**Ask RIVET and Spark**
+- Ask about your PC in plain language. Answers are built from readings RIVET takes itself, and any fix is shown as a preview first. After the trial, Free gets 3 answers a day, resetting at local midnight. Pro is unlimited.
 - Spark, Ask RIVET's character, comes up over any app with Ctrl+Alt+Space.
 - The model (Qwen3 on llama.cpp) runs on your own PC: no account, no cloud. RIVET recommends a size for your PC, from 0.48 GB to 5.03 GB, downloaded once and only when you choose, or you can use a GGUF model file you already have. If Ollama or Foundry Local already runs on your PC, RIVET can use it instead, over loopback only.
 
@@ -67,7 +67,7 @@ All screenshots are taken in RIVET's demo mode, which shows a made-up PC, in the
 
 ## Free vs Pro
 
-Every install starts with a 14-day trial of everything, once per PC. After that, Free keeps working with no time limit. Pro is a one-time in-app purchase of $4.99 through the Microsoft Store (the Store shows the price in your local currency) and tied to your Microsoft account. There is no subscription.
+Every install starts with a 5-day trial of everything, once per PC. After that, Free keeps working with no time limit. Pro is a one-time in-app purchase of $4.99 through the Microsoft Store (the Store shows the price in your local currency) and tied to your Microsoft account. There is no subscription.
 
 | | Free | Pro |
 | --- | :---: | :---: |
@@ -76,7 +76,7 @@ Every install starts with a 14-day trial of everything, once per PC. After that,
 | Delay startup apps | Up to 2 | Unlimited |
 | Clean up temporary files and caches | Yes | Yes |
 | Advanced cleanup | | Yes |
-| Checkup | One fix per run | Every fix, applied in stages |
+| Checkup | First checkup fixes everything, then one fix per checkup | Every fix, applied in stages |
 | Privacy, context-menu and visual-effects settings | Yes | Yes |
 | Windows AI switches (Recall, Click to Do, Copilot) | Yes | Yes |
 | Full settings catalogue | | Yes |
@@ -86,7 +86,7 @@ Every install starts with a 14-day trial of everything, once per PC. After that,
 | Guard (re-apply protected choices after updates) | | Yes |
 | Import a profile | Yes | Yes |
 | Export a profile | | Yes |
-| Ask RIVET and Spark | | Yes |
+| Ask RIVET and Spark | 3 answers a day | Unlimited |
 
 ## System requirements
 
@@ -94,7 +94,7 @@ Every install starts with a 14-day trial of everything, once per PC. After that,
 - x64 PC
 - 4 GB of memory minimum (as listed on the Microsoft Store)
 - About 88 MB for the app
-- Ask RIVET (Pro) needs an extra 0.48 GB to 5.03 GB for the model you choose. The smallest model suits PCs with little memory; the default suits 8 GB PCs; the largest wants a 32 GB PC.
+- Ask RIVET needs an extra 0.48 GB to 5.03 GB for the model you choose. The smallest model suits PCs with little memory; the default suits 8 GB PCs; the largest wants a 32 GB PC.
 - RIVET always runs as a standard user. A few machine-wide changes need administrator rights: with Admin mode turned on, Windows shows its own permission prompt for each one.
 
 ## Privacy
@@ -106,13 +106,13 @@ The full, exact list of network activity is in [PRIVACY.md](PRIVACY.md).
 ## FAQ
 
 **Is RIVET free?**
-Yes. Installing is free and everything is unlocked for 14 days. After that, Free keeps working with no time limit. Pro is an optional one-time purchase of $4.99.
+Yes. Installing is free and everything is unlocked for 5 days. After that, Free keeps working with no time limit, including 3 Ask RIVET answers a day. Pro is an optional one-time purchase of $4.99.
 
 **Does RIVET send my data anywhere?**
 No. There is no telemetry, no analytics, no crash reporting and no account. See [PRIVACY.md](PRIVACY.md) for every network connection and when it happens.
 
 **Does the AI assistant run locally?**
-Yes. Ask RIVET runs a Qwen3 model through llama.cpp on your own PC. The model is downloaded once, only if you choose to, and after that Ask RIVET works offline. Ask RIVET is part of Pro and of the 14-day trial.
+Yes. Ask RIVET runs a Qwen3 model through llama.cpp on your own PC. The model is downloaded once, only if you choose to, and after that Ask RIVET works offline. Ask RIVET is unlimited in Pro and the 5-day trial; after the trial, Free gets 3 answers a day.
 
 **Can RIVET turn off Recall and Copilot?**
 RIVET has switches for Recall, Recall snapshots, Click to Do, the Copilot app and the legacy Copilot pane. Recall and Click to Do only exist on Copilot+ PCs, and RIVET shows "Not on this PC" elsewhere. Microsoft documents the Recall policies for Pro, Enterprise and Education; Windows Home may ignore them. Most of these switches are Windows policies that need administrator rights: with Admin mode on, Windows asks you each time; without it, RIVET opens the right place in Windows.

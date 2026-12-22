@@ -18,7 +18,7 @@ Only the current version on the Microsoft Store receives fixes. The Store update
 
 | Version | Supported |
 | --- | --- |
-| 3.7.x (current Store version) | Yes |
+| 3.8.x (current Store version) | Yes |
 | Older 3.x | No, please update from the Store |
 | RIVET 2.1 and earlier | No |
 

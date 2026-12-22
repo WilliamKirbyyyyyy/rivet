@@ -1,6 +1,6 @@
 # RIVET privacy and network activity
 
-This page lists every network connection the RIVET app (version 3.7.8) can cause, what is sent, and when. It was written from an audit of the app's code on 16 December 2026. The legal privacy policy is at [get-rivet.com/privacy](https://get-rivet.com/privacy/); this page is the technical detail behind it.
+This page lists every network connection the RIVET app (version 3.8.0) can cause, what is sent, and when. It was written from an audit of the app's code on 16 December 2026 and checked against the 3.8.0 changes on 22 December 2026. The legal privacy policy is at [get-rivet.com/privacy](https://get-rivet.com/privacy/); this page is the technical detail behind it.
 
 ## The short version
 
@@ -16,9 +16,9 @@ This page lists every network connection the RIVET app (version 3.7.8) can cause
 | --- | --- | --- | --- | --- |
 | 1 | AI model download | `huggingface.co`, which redirects to Hugging Face's download servers | Only after you accept a prompt that shows the model name and size, the first time you use an AI feature or when you pick a different model size. Never in the background. | One HTTPS GET for a fixed file URL from RIVET's built-in catalogue. A `Range` header is added when resuming a partial download. No query string, no identifiers, nothing uploaded. |
 | 2 | Pro licence check | Microsoft Store service in Windows (`StoreContext.GetAppLicenseAsync`) | When RIVET starts, in the Store build. Windows answers from its cached licence, so this works offline. | RIVET sends nothing of its own. Any traffic belongs to Windows. |
-| 3 | Pro price | Microsoft Store service in Windows (`GetAssociatedStoreProductsAsync`) | Once per session, when you open Settings or reach the startup-delay limit, and only if you don't own Pro. | RIVET sends nothing of its own. The Store returns the price in your local currency. |
+| 3 | Pro price | Microsoft Store service in Windows (`GetAssociatedStoreProductsAsync`) | Once per session, when you open Settings, reach the startup-delay limit or see the Pro card, and only if you don't own Pro. | RIVET sends nothing of its own. The Store returns the price in your local currency. |
 | 4 | Buying Pro | Microsoft Store purchase dialog (`RequestPurchaseAsync`) | Only when you press Buy. | The purchase is handled entirely by the Store. |
-| 5 | Rating dialog | Microsoft Store's own rating dialog (`RequestRateAndReviewAppAsync`) | At most once every 120 days, only after something RIVET did worked, and never again once you have rated or dismissed it twice. | Nothing, unless you choose to leave a rating, which the Store sends. |
+| 5 | Rating dialog | Microsoft Store's own rating dialog (`RequestRateAndReviewAppAsync`) | At most once, ever, and only after something RIVET did worked. | Nothing, unless you choose to leave a rating, which the Store sends. |
 | 6 | Ollama (optional) | `127.0.0.1:11434` on this PC | Only if Ollama is already running and Ask RIVET is used. | Your question and the readings RIVET took, to the model on your own PC. |
 | 7 | Foundry Local (optional) | `127.0.0.1:5273` on this PC | Only if Foundry Local is already running and Ask RIVET is used. | As above, on your own PC. |
 
@@ -38,9 +38,9 @@ This page lists every network connection the RIVET app (version 3.7.8) can cause
 
 To show you what your PC is doing, RIVET reads system information locally: processes, services, startup entries, scheduled tasks, installed Store apps, registry settings it manages, performance counters, and network adapter status (for example whether Wi-Fi is connected). None of this leaves your PC.
 
-RIVET stores its settings, history, snapshots, startup measurements, trial marker, a local crash log and any downloaded model in `%LOCALAPPDATA%\KirbySystems\RIVET`. The crash log is a file on your PC; it is never uploaded.
+RIVET stores its settings, history, snapshots, startup measurements, trial marker, a daily count of free Ask RIVET answers, a local crash log and any downloaded model in `%LOCALAPPDATA%\KirbySystems\RIVET`. The crash log is a file on your PC; it is never uploaded.
 
-So that the 14-day trial runs once per PC and doesn't restart after a reinstall, RIVET asks Windows for its publisher-specific device ID (`SystemIdentification.GetSystemIdForPublisher`), which is different for every publisher, and keeps the trial marker on your PC. It is never sent anywhere.
+So that the 5-day trial runs once per PC and doesn't restart after a reinstall, RIVET asks Windows for its publisher-specific device ID (`SystemIdentification.GetSystemIdForPublisher`), which is different for every publisher, and keeps the trial marker on your PC. It is never sent anywhere.
 
 ## The sign-in agent
 

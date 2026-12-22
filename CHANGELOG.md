@@ -4,13 +4,14 @@ User-facing changes to RIVET, newest first. Dates are when each version reached 
 
 ## 3.8.0 (18 December 2026)
 
-- The Pro trial is 5 days from first launch (was 14).
-- After the trial, Free gets 3 Ask RIVET and Spark answers a day, resetting at local midnight. Pro is unlimited.
+- The Pro trial is 5 days from first launch (was 14). It applies to existing installs too, with a one-time notice.
+- After the trial, Free gets 3 AI-written Ask RIVET and Spark answers a day, resetting at local midnight. Pro is unlimited.
 - Checkup says exactly what can be undone: settings and startup changes, not deleted files.
 - Apps from the Microsoft Store, such as Teams, show their own icon instead of a blank one.
 - Steam, Claude, Discord, Spotify, WhatsApp, Epic Games, Roblox and Zoom are now recognised.
 - RIVET lists itself as RIVET by Kirby Systems, not as an unknown publisher.
 - Ask RIVET quotes the same cleanup figure as the Cleanup card.
+- New taskbar icons.
 
 ## 3.7.8 (9 December 2026)
 

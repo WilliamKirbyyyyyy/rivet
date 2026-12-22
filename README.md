@@ -76,7 +76,7 @@ Every install starts with a 5-day trial of everything, once per PC. After that, 
 | Delay startup apps | Up to 2 | Unlimited |
 | Clean up temporary files and caches | Yes | Yes |
 | Advanced cleanup | | Yes |
-| Checkup | First checkup fixes everything, then one fix per checkup | Every fix, applied in stages |
+| Checkup | One free Fix all per install, available until it's used, then one fix per checkup | Every fix, applied in stages |
 | Privacy, context-menu and visual-effects settings | Yes | Yes |
 | Windows AI switches (Recall, Click to Do, Copilot) | Yes | Yes |
 | Full settings catalogue | | Yes |
